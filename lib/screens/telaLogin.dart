@@ -37,7 +37,17 @@ class _TelaLoginState extends State<TelaLogin> {
                 ),
               ),
               SizedBox(height: 100),
-              ElevatedButton(onPressed: () {}, child: Text('Enviar')),
+              Container(
+                padding: const EdgeInsets.all(8.0),
+                decoration: BoxDecoration(),
+                child: ElevatedButton(
+                  onPressed: () {},
+                  child: Text('Enviar'),
+                  style: ButtonStyle(
+                    backgroundColor: WidgetStatePropertyAll(Colors.amber),
+                  ),
+                ),
+              ),
             ],
           ),
         ),
